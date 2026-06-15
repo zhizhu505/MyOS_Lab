@@ -6,3 +6,7 @@ edition = "2021"
 # See more keys and their definitions at https://doc.rust-lang.org/cargo/reference/manifest.html
 
 [dependencies]
+buddy_system_allocator = { path = "vendor/buddy_system_allocator" }
+
+[patch.crates-io]
+spin = { path = "vendor/spin" }
